@@ -1,0 +1,14 @@
+[project]
+name = "campus_explorer"
+version = "0.1.0"
+description = "A command-line interface for parsing json."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "types-requests>=2.33.0.20261030",
+]
