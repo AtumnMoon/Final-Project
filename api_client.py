@@ -1,6 +1,6 @@
 """API for parsing and validating http/json calls."""
 
-from typing import Any, override
+from typing import Any
 
 import requests
 
@@ -16,7 +16,6 @@ class ApiError(Exception):
         self.message = message
         self.status_code = status_code
 
-    @override
     def __str__(self) -> str:
         if self.status_code is not None:
             return f"[{self.status_code}] {self.message}"
