@@ -5,6 +5,7 @@ description = "A command-line interface for parsing json."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "pytest>=9.2.0",
     "requests>=2.34.2",
 ]
 
@@ -12,3 +13,7 @@ dependencies = [
 dev = [
     "types-requests>=2.33.0.20261030",
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
